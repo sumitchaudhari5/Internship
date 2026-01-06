@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+/* Header */
+.header {
+    background-color: #6fb36f;
+    color: white;
+    padding: 30px;
+}
+
+.header h1 {
+    margin: 0;
+    font-style: italic;
+}
+
+.header p {
+    margin-top: 5px;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    padding: 20px;
+}
+
+/* Menu */
+.menu {
+    width: 180px;
+}
+
+.menu-item {
+    display: block;
+    padding: 10px;
+    margin-bottom: 10px;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.green {
+    background-color: #00a65a;
+}
+
+.cyan {
+    background-color: #00ffff;
+    color: black;
+}
+
+.gray {
+    background-color: #eaeaea;
+    color: black;
+}
+
+/* Content */
+.content {
+    flex: 1;
+    padding: 0 30px;
+}
+
+.links a {
+    color: blue;
+    text-decoration: underline;
+}
+
+.logo-submit {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.logo-submit img {
+    width: 150px;
+}
+
+.logo-submit button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: #3c98d9;
+    color: white;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+/* Footer */
+.footer {
+    background-color: #eee;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.g-logo {
+    width: 90px;
+    height: auto;
+}
